@@ -1,0 +1,9 @@
+{
+  "name": "api-papelaria",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix frontend start",
+    "dev": "npm --prefix frontend dev"
+  }
+}
